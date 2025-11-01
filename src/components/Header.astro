@@ -1,0 +1,91 @@
+<header class="bg-white shadow-md sticky top-0 z-50">
+    <div class="bg-red-800 text-white py-2">
+      <div class="container mx-auto px-4 flex justify-between items-center text-sm md:text-base">
+            <div class="flex items-center">
+                <i class="fas fa-truck mr-2"></i>
+                <span>Livraison gratuite - Pas de minimum</span>
+            </div>
+            <div>
+                <span><i class="fas fa-phone mr-2"></i> +225  01 01 45 65 90/25 21 00 27 96</span>
+            </div>
+        </div>
+    </div>
+    
+    <div class="container mx-auto px-4 py-4">
+        <div class="flex justify-between items-center">
+            <div>
+                <a href="https://wa.me/2250101456590">
+                    <img src="/logo/logo.jpg" alt="SEREX-CI Logo" class="h-12">
+                </a>
+            </div>
+
+            <div class="hidden md:flex items-center space-x-4">
+                <nav>
+                    <ul class="flex space-x-6">
+                        <li><a href="#home" class="text-red-500 font-medium hover:text-red-500">Accueil</a></li>
+                        <li><a href="#products" class="text-gray-600 hover:text-blue-500">Produits</a></li>
+                        <li><a href="#testimonials" class="text-gray-600 hover:text-blue-500">Témoignages</a></li>
+                        <li><a href="#about" class="text-gray-600 hover:text-blue-500">À propos</a></li>
+                        <li><a href="#footer-contact" class="text-gray-600 hover:text-blue-500">Contact</a></li>
+                        </ul>
+                </nav>
+                <div class="relative">
+                    <input type="text" placeholder="Rechercher..." class="px-4 py-2 border rounded-l focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm">
+                    <button class="bg-red-500 text-white px-3 py-2 rounded-r hover:bg-red-600">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+                <a href="https://wa.me/2250101456590" target="_blank" class="bg-red-500 text-white px-4 py-2 rounded hover:bg-red-600 flex items-center text-sm">
+                    <i class="fab fa-whatsapp mr-2"></i> Commander
+                </a>
+            </div>
+
+            <button id="mobile-menu-button" class="md:hidden text-blue-800 text-2xl focus:outline-none">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </div>
+
+    <div id="mobile-menu-links" class="hidden md:hidden bg-white border-t border-gray-200 absolute w-full shadow-lg">
+        <nav class="px-4 pt-4 pb-4 space-y-2">
+            <ul class="flex flex-col space-y-2">
+                <li><a href="#home" class="block py-2 text-blue-800 font-medium hover:text-blue-500">Accueil</a></li>
+                <li><a href="#products" class="block py-2 text-gray-600 hover:text-blue-500">Produits</a></li>
+                <li><a href="#testimonials" class="block py-2 text-gray-600 hover:text-blue-500">Témoignages</a></li>
+                <li><a href="#about" class="block py-2 text-gray-600 hover:text-blue-500">À propos</a></li>
+                <li><a href="#footer-contact" class="block py-2 text-gray-600 hover:text-blue-500">Contact</a></li>
+                </ul>
+            <div class="pt-4 space-y-4">
+                <div class="relative flex">
+                    <input type="text" placeholder="Rechercher..." class="w-full px-4 py-2 border rounded-l focus:outline-none text-black">
+                    <button class="bg-blue-500 text-white px-4 py-2 rounded-r hover:bg-blue-600">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+                <a href="https://wa.me/2250101456590" target="_blank" class="block w-full text-center bg-green-500 text-white px-4 py-2 rounded hover:bg-green-600">
+                    <i class="fab fa-whatsapp mr-2"></i> Commander
+                </a>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // --- GESTION DU MENU MOBILE ---
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenuLinks = document.getElementById('mobile-menu-links');
+        
+        if (mobileMenuButton && mobileMenuLinks) {
+            mobileMenuButton.addEventListener('click', function() {
+                mobileMenuLinks.classList.toggle('hidden'); 
+            });
+
+            mobileMenuLinks.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenuLinks.classList.add('hidden'); 
+                });
+            });
+        }
+    });
+</script>

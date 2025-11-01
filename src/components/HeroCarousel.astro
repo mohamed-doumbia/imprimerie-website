@@ -1,0 +1,261 @@
+<section class="carousel-container bg-white py-12" id="home">
+    
+    <div class="carousel-slide active"> 
+        <div class="container mx-auto px-4 h-full grid grid-cols-1 md:grid-cols-2 items-start gap-8">
+            <div class="text-left md:pr-8 carousel-text-column pt-20 md:pt-30"> 
+                <h1 class="text-3xl md:text-4xl font-bold mb-4 text-gray-800">Soyez Créatif & Personnalisez Vos Objets</h1>
+                <p class="text-base md:text-lg mb-6 text-gray-600">Impression sur t-shirts, polos, casquettes, tasses et bien plus !<br>Des milliers de designs ou importez le vôtre.</p>
+                <div class="flex space-x-4">
+                    <a href="https://wa.me/2250101456590" class="bg-red-500 text-white px-5 py-2 md:px-6 md:py-3 rounded hover:bg-red-600 transition text-sm md:text-base">Contactez-nous</a>
+                    <a href="https://wa.me/2250101456590" class="bg-white border border-gray-300 text-gray-800 px-5 py-2 md:px-6 md:py-3 rounded hover:bg-gray-100 transition text-sm md:text-base">Demander un devis</a>
+                </div>
+            </div>
+            <div class="flex justify-center items-start carousel-image-column">
+                <div class="carousel-image-frame">
+                    <img src="/images/pepo4.jpg" alt="Personnalisation de produits">
+                    <button class="carousel-prev"><i class="fas fa-chevron-left"></i></button>
+                    <button class="carousel-next"><i class="fas fa-chevron-right"></i></button>
+                    <div class="carousel-nav">
+                        <div class="carousel-dot active" data-slide="0"></div>
+                        <div class="carousel-dot" data-slide="1"></div>
+                        <div class="carousel-dot" data-slide="2"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="carousel-slide">
+         <div class="container mx-auto px-4 h-full grid grid-cols-1 md:grid-cols-2 items-start gap-8">
+            <div class="text-left md:pr-8 carousel-text-column pt-20 md:pt-30">
+                <h1 class="text-3xl md:text-4xl font-bold mb-4 text-gray-800">Impression Professionnelle de Qualité</h1>
+                <p class="text-base md:text-lg mb-6 text-gray-600">Des produits d'impression de haute qualité pour votre entreprise.<br>Cartes de visite, flyers, brochures et bien plus.</p>
+                <div class="flex space-x-4">
+                    <a href="https://wa.me/2250101456590" class="bg-red-500 text-white px-5 py-2 md:px-6 md:py-3 rounded hover:bg-re-600 transition text-sm md:text-base">Contactez-nous</a>
+                    <a href="https://wa.me/2250101456590" class="bg-white border border-gray-300 text-gray-800 px-5 py-2 md:px-6 md:py-3 rounded hover:bg-gray-100 transition text-sm md:text-base">Demander un devis</a>
+                </div>
+            </div>
+            <div class="flex justify-center items-start carousel-image-column">
+                <div class="carousel-image-frame">
+                    <img src="/images/T-shirt1.jpg" alt="Impression professionnelle">
+                     <button class="carousel-prev"><i class="fas fa-chevron-left"></i></button>
+                    <button class="carousel-next"><i class="fas fa-chevron-right"></i></button>
+                    <div class="carousel-nav">
+                        <div class="carousel-dot" data-slide="0"></div>
+                        <div class="carousel-dot active" data-slide="1"></div>
+                        <div class="carousel-dot" data-slide="2"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="carousel-slide">
+        <div class="container mx-auto px-4 h-full grid grid-cols-1 md:grid-cols-2 items-start gap-8">
+            <div class="text-left md:pr-8 carousel-text-column pt-20 md:pt-30">
+                <h1 class="text-3xl md:text-4xl font-bold mb-4 text-gray-800">Conception Créative Sur Mesure</h1>
+                <p class="text-base md:text-lg mb-6 text-gray-600">Notre équipe de designers est à votre service<br>pour créer des designs uniques qui vous représentent.</p>
+                <div class="flex space-x-4">
+                    <a href="https://wa.me/2250101456590" class="bg-red-500 text-white px-5 py-2 md:px-6 md:py-3 rounded hover:bg-red-600 transition text-sm md:text-base">Contactez-nous</a>
+                    <a href="https://wa.me/2250101456590" class="bg-white border border-gray-300 text-gray-800 px-5 py-2 md:px-6 md:py-3 rounded hover:bg-gray-100 transition text-sm md:text-base">Demander un devis</a>
+                </div>
+            </div>
+            <div class="flex justify-center items-start carousel-image-column">
+                <div class="carousel-image-frame">
+                    <img src="/images/pagne1.jpg" alt="Design créatif">
+                     <button class="carousel-prev"><i class="fas fa-chevron-left"></i></button>
+                    <button class="carousel-next"><i class="fas fa-chevron-right"></i></button>
+                    <div class="carousel-nav">
+                        <div class="carousel-dot" data-slide="0"></div>
+                        <div class="carousel-dot" data-slide="1"></div>
+                        <div class="carousel-dot active" data-slide="2"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    .carousel-container {
+        position: relative;
+        overflow: hidden;
+        background-color: #ffffff;
+    }
+    
+    .carousel-slide {
+        display: none;
+        width: 100%;
+        height: 100%;
+        transition: opacity 0.5s ease;
+    }
+    
+    .carousel-slide.active {
+        display: block;
+        opacity: 1;
+    }
+
+    .carousel-image-frame {
+        aspect-ratio: 4 / 5;
+        width: 100%;  
+        max-width: 450px;
+        margin: 0 auto;
+        border-radius: 0.75rem;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+        overflow: hidden;
+        position: relative;
+    }
+
+    .carousel-image-frame img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center top;
+    }
+    
+    .carousel-nav {
+        position: absolute;
+        bottom: 15px;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        gap: 8px;
+        z-index: 5;
+    }
+    
+    .carousel-dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background-color: rgba(255, 255, 255, 0.7);
+        border: 1px solid rgba(0,0,0,0.1);
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+    
+    .carousel-dot.active {
+        background-color: #3b82f6;
+    }
+    
+    .carousel-prev, .carousel-next {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background-color: rgba(0,0,0,0.3);
+        color: white;
+        border: none;
+        width: 35px; 
+        height: 35px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        z-index: 10;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+
+    .carousel-image-frame:hover .carousel-prev,
+    .carousel-image-frame:hover .carousel-next {
+        opacity: 1;
+    }
+    
+    .carousel-prev {
+        left: 15px;
+    }
+    
+    .carousel-next {
+        right: 15px;
+    }
+
+    /* Styles responsives pour le carousel */
+    @media (max-width: 768px) {
+        .carousel-image-frame {
+            max-width: 100%;
+            order: -1;
+        }
+        .carousel-slide .grid {
+            flex-direction: column;
+        }
+        .carousel-slide .carousel-text-column {
+            order: 2;
+            text-align: center;
+            margin-top: 20px;
+        }
+        .carousel-slide .carousel-image-column {
+            order: 1;
+        }
+        .carousel-slide .flex.space-x-4 {
+            justify-content: center; 
+        }
+    }
+</style>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+    // --- GESTION DU CAROUSEL ---
+    let currentSlide = 0;
+    const carousel = document.querySelector('.carousel-container');
+    if (!carousel) return; 
+
+    // CHANGEMENT 1: On dit à TS que ce sont des éléments HTML
+    const slides = carousel.querySelectorAll('.carousel-slide') as NodeListOf<HTMLElement>;
+    const dots = carousel.querySelectorAll('.carousel-dot') as NodeListOf<HTMLElement>;
+    const totalSlides = slides.length;
+    
+    if (totalSlides === 0) return;
+
+    // CHANGEMENT 2: On type le paramètre 'n' comme étant un nombre
+    function showSlide(n: number) {
+        if (n >= totalSlides) {
+            currentSlide = 0;
+        } else if (n < 0) {
+            currentSlide = totalSlides - 1;
+        } else {
+            currentSlide = n;
+        }
+
+        slides.forEach((slide, index) => {
+            slide.classList.toggle('active', index === currentSlide);
+        });
+        
+        dots.forEach((dot, index) => {
+            dot.classList.toggle('active', (index % totalSlides) === currentSlide);
+        });
+    }
+    
+    function nextSlide() {
+        showSlide(currentSlide + 1);
+    }
+    
+    function prevSlide() {
+        showSlide(currentSlide - 1);
+    }
+    
+    carousel.querySelectorAll('.carousel-next').forEach(button => {
+        button.addEventListener('click', nextSlide);
+    });
+    carousel.querySelectorAll('.carousel-prev').forEach(button => {
+        button.addEventListener('click', prevSlide);
+    });
+    
+    carousel.querySelectorAll('.carousel-dot').forEach(dot => {
+        dot.addEventListener('click', () => {
+            // CHANGEMENT 3: On gère le cas où l'attribut est 'null'
+            // L'opérateur '??' dit : "si c'est null, utilise '0' à la place"
+            const slideData = dot.getAttribute('data-slide') ?? '0';
+            showSlide(parseInt(slideData)); 
+        });
+    });
+    
+    let autoSlide = setInterval(nextSlide, 5000);
+
+    carousel.addEventListener('mouseenter', () => clearInterval(autoSlide));
+    carousel.addEventListener('mouseleave', () => {
+        autoSlide = setInterval(nextSlide, 2000);
+    });
+    
+    showSlide(0); 
+});
+</script>
